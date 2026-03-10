@@ -8,4 +8,12 @@
 - 😄 Pronouns: He/Him
 - 📝 Currently expanding my portfolio with real-world data analysis projects.
 - 👯 We can connect on https://www.instagram.com/juancyzius/
-- ⚡ Fun fact: Soy de Argentina 
+- ⚡ Fun fact: Soy de Argentina
+
+<p align="center">
+<img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/> 
+<img src="https://img.shields.io/badge/Google%20Sheets-%2334A853?style=for-the-badge&logo=googlesheets&logoColor=white"/> 
+<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+<img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white"/>
+</p>
