@@ -11,8 +11,6 @@
 - ⚡ Fun fact: Soy de Argentina
 
 <Br>
-<hr>
-<Br>
 <h1 align="center">Skills I have! 🤸‍♂</h1>
 <Br>
 
