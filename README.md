@@ -10,6 +10,12 @@
 - 👯 We can connect on https://www.instagram.com/juancyzius/
 - ⚡ Fun fact: Soy de Argentina
 
+<Br>
+<hr>
+<Br>
+<h1 align="center">Skills I have! 🤸‍♂</h1>
+<Br>
+
 <p align="center">
 <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/> 
 <img src="https://img.shields.io/badge/Google%20Sheets-%2334A853?style=for-the-badge&logo=googlesheets&logoColor=white"/> 
@@ -17,3 +23,5 @@
 <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white"/>
 </p>
+
+<Br>
